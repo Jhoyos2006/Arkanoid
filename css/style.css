@@ -1,0 +1,33 @@
+.contenedor-juego {
+    position: relative;
+    width: 560px;
+}
+
+#myArkanoid {
+    border: 1px solid black;
+}
+
+#gameOver {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 560px;
+    height: 400px;
+    background: rgba(0, 0, 0, 0.85);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.oculto {
+    display: none;
+}
+
+#gameOver button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
